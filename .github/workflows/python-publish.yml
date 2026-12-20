@@ -25,10 +25,10 @@ jobs:
           - os: macos-15
             platform: sdist
     steps:
-    - uses: actions/checkout@v4
+    - uses: actions/checkout@v5
 
     - name: Set up Python
-      uses: actions/setup-python@v5
+      uses: actions/setup-python@v6
       with:
         # The existing setup.py uses distutils, which Python 3.12 removed.
         python-version: '3.11'
@@ -95,7 +95,7 @@ jobs:
         file bindings/python/keystone/libkeystone.dylib
         lipo bindings/python/keystone/libkeystone.dylib -verify_arch "$expected_arch"
 
-    - uses: actions/upload-artifact@v4
+    - uses: actions/upload-artifact@v5
       with:
          name: keystone-${{ matrix.os }}-${{ matrix.platform }}
          path: ${{ github.workspace }}/bindings/python/dist/*

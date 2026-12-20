@@ -20,7 +20,7 @@ KS_API_MINOR                    EQU 9
 ; Package version
 KS_VERSION_MAJOR                EQU KS_API_MAJOR   
 KS_VERSION_MINOR                EQU KS_API_MINOR   
-KS_VERSION_EXTRA                EQU 1
+KS_VERSION_EXTRA                EQU 3
 KS_MAKE_VERSION                 EQU 9d ; ((major << 8) + minor)
 
 ; Architecture type ks_arch
